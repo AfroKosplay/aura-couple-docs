@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности — AuraCouple</title>
+  <style>
+    :root { --bg: #0f1117; --card: #181b24; --text: #e8eaf0; --muted: #9aa3b2; --accent: #c084fc; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 800px; margin: 0 auto; padding: 32px 20px 64px; }
+    .card { background: var(--card); border-radius: 16px; padding: 28px; box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
+    h1 { margin-top: 0; font-size: 26px; }
+    h2 { margin-top: 26px; font-size: 18px; color: #ffffff; border-bottom: 1px solid #282d3d; padding-bottom: 6px; }
+    p, li { color: var(--text); font-size: 15px; }
+    .muted { color: var(--muted); font-size: 13px; }
+    .notice { background: #221d33; border-left: 3px solid var(--accent); padding: 12px 16px; border-radius: 8px; margin: 16px 0; }
+    .lang-nav { margin-bottom: 20px; }
+    .lang-nav a { color: var(--accent); text-decoration: none; margin-right: 16px; font-weight: 600; }
+    a { color: var(--accent); }
+    hr { border: none; border-top: 1px solid #282d3d; margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="lang-nav">
+        <a href="#ru">Русский</a>
+        <a href="#en">English</a>
+      </div>
+
+      <section id="ru">
+        <h1>Политика конфиденциальности приложения AuraCouple</h1>
+        <p class="muted">Дата вступления в силу: 19 декабря 2026 г.</p>
+
+        <p>Настоящая Политика конфиденциальности описывает, какие данные собирает, использует, синхронизирует и защищает мобильное приложение <strong>AuraCouple</strong> (пакет <code>com.auracouple.app</code>, далее — «Приложение»).</p>
+
+        <div class="notice">
+          <strong>Важно (не является медицинским изделием):</strong> AuraCouple предназначено для личного ведения женского календаря, прогноза цикла и бережного взаимодействия в паре. Расчёты цикла, фертильности и недель беременности носят информационный характер, не являются медицинской диагностикой, средством контрацепции или заменой консультации врача.
+        </div>
+
+        <h2>1. Какие данные мы собираем</h2>
+        <ul>
+          <li><strong>Данные аккаунта:</strong> идентификатор пользователя (User ID), имя/псевдоним, роль в паре и адрес электронной почты (при входе через Google / Firebase Authentication).</li>
+          <li><strong>Данные о здоровье и цикле (вводятся добровольно):</strong> даты менструации, длина и фаза цикла, интенсивность выделений, симптомы, уровень самочувствия и настроения, режим отслеживания цикла или беременности, личные заметки.</li>
+          <li><strong>Данные взаимодействия в паре:</strong> код привязки пары, настройки уровня приватности (что именно видит партнёр), сигналы заботы, запросы («хотелки»), общий вишлист, планер, адвент-календари, сессии выбора фильмов и мини-игр.</li>
+          <li><strong>Локальные данные устройства:</strong> кеш базы данных и настройки приложения (Room, DataStore), необходимые для офлайн-работы и виджетов.</li>
+          <li><strong>Технические данные и уведомления:</strong> токен push-уведомлений (Firebase Cloud Messaging) и данные проверки целостности приложения (Firebase App Check / Google Play Integrity) для защиты от злоупотреблений.</li>
+        </ul>
+
+        <h2>2. Как мы используем данные и передаём ли их третьим лицам</h2>
+        <ul>
+          <li>Для расчёта календаря цикла, напоминаний и отображения виджета.</li>
+          <li>Для синхронизации данных между вами и вашим партнёром строго в рамках выбранных вами настроек приватности (личные заметки остаются приватными).</li>
+          <li>Для формирования персональных советов заботы и подборок фильмов с помощью <strong>Google Gemini / Firebase AI</strong> (передаётся только необходимый обезличенный контекст без продажи данных).</li>
+          <li>Для доставки push-уведомлений и защиты сервиса от атак.</li>
+        </ul>
+        <p>Мы <strong>не показываем рекламу</strong>, <strong>не продаём</strong> данные о здоровье и личную информацию и не передаём их рекламным сетям или дата-брокерам.</p>
+
+        <h2>3. Хранение и защита данных</h2>
+        <p>Облачные данные передаются по зашифрованному соединению (HTTPS/TLS) и хранятся в инфраструктуре <strong>Google Firebase (Cloud Firestore, Firebase Authentication)</strong> с разграничением доступа по аккаунту и привязанной паре.</p>
+
+        <h2>4. Удаление аккаунта и данных</h2>
+        <p>Вы можете навсегда удалить свой аккаунт, историю цикла, заметки и все облачные данные в любой момент внутри Приложения («Профиль / Настройки» → «Удалить аккаунт») либо через <a href="./delete-account.html">страницу запроса удаления аккаунта</a>.</p>
+
+        <h2>5. Возрастные ограничения</h2>
+        <p>Приложение не предназначено для детей младше 13 лет (в ряде юрисдикций — младше 16 лет). Мы сознательно не собираем данные детей.</p>
+
+        <h2>6. Контакты</h2>
+        <p>По вопросам конфиденциальности и удаления данных: <a href="mailto:afrokosplay@gmail.com">afrokosplay@gmail.com</a></p>
+      </section>
+
+      <hr />
+
+      <section id="en">
+        <h1>Privacy Policy — AuraCouple</h1>
+        <p class="muted">Effective date: December 19, 2026</p>
+
+        <p>This Privacy Policy describes how the <strong>AuraCouple</strong> mobile application (<code>com.auracouple.app</code>, "App") collects, uses, syncs, and protects your data.</p>
+
+        <div class="notice">
+          <strong>Medical Disclaimer:</strong> AuraCouple is a menstrual cycle calendar and couple care companion for informational purposes only. Cycle, fertility, and pregnancy estimates are not medical advice, diagnosis, treatment, or a method of contraception. Always consult a qualified healthcare professional.
+        </div>
+
+        <h2>1. Data We Collect</h2>
+        <ul>
+          <li><strong>Account Information:</strong> User ID, display name, partner role, and email address (when signing in via Google / Firebase Authentication).</li>
+          <li><strong>Health &amp; Cycle Data (voluntarily provided):</strong> Period dates, cycle length and phases, flow intensity, symptoms, wellness and mood check-ins, cycle/fertility/pregnancy tracking mode, and private cycle notes.</li>
+          <li><strong>Couple Interaction Data:</strong> Pair-linking codes, partner privacy/access settings, care signals, craving requests, shared wishlists, planner entries, advent calendars, movie-night picks, and mini-game sessions.</li>
+          <li><strong>Local Device Data:</strong> Local cache and preferences (Room, DataStore) for offline access and home-screen widgets.</li>
+          <li><strong>Technical &amp; Notification Data:</strong> Push notification tokens (Firebase Cloud Messaging) and app integrity tokens (Firebase App Check / Google Play Integrity) for security and abuse prevention.</li>
+        </ul>
+
+        <h2>2. How We Use Data</h2>
+        <ul>
+          <li>To calculate cycle forecasts, reminders, and home-screen widget updates.</li>
+          <li>To sync permitted information with your linked partner according to your privacy toggles (private notes stay private).</li>
+          <li>To generate partner care tips and movie recommendations via <strong>Google Gemini / Firebase AI</strong> using only necessary context.</li>
+          <li>To deliver push notifications and protect the service from unauthorized access.</li>
+        </ul>
+        <p>We do <strong>not</strong> display third-party ads, and we <strong>never sell</strong> your health or personal data.</p>
+
+        <h2>3. Storage &amp; Security</h2>
+        <p>All cloud data is encrypted in transit (HTTPS/TLS) and stored in <strong>Google Firebase (Cloud Firestore, Firebase Authentication)</strong>.</p>
+
+        <h2>4. Account &amp; Data Deletion</h2>
+        <p>You can permanently delete your account and all associated health and couple data at any time in the App (Profile / Settings → Delete Account) or via our <a href="./delete-account.html">Account Deletion page</a>.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>The App is not intended for children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+        <h2>6. Contact</h2>
+        <p>For privacy inquiries or deletion requests: <a href="mailto:afrokosplay@gmail.com">afrokosplay@gmail.com</a></p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
